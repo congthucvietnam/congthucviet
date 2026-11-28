@@ -1,39 +1,53 @@
 {
-    "schema_version": 1,
-    "product": "CongThucViet",
-    "channel": "stable",
-    "version": "0.01.20261111",
-    "version_display": "v0.01 (Bản Ổn Định Chính Thức - 11/11/2026)",
-    "version_code": 20261111,
-    "release_date": "2026-11-12T11:53:24Z",
-    "min_supported_word": "2013",
-    "min_supported_os": "Windows 10",
-    "installer": {
-        "filename": "Setup_CongThucViet_v0.01_Stable_11.11.2026.exe",
-        "size_bytes": 5940736,
-        "sha256": "1af18260276d21fb31c3fe22af03161c8e3bdf22a33f43db7b6d7780bd34f164",
-        "authenticode_required": false,
-        "download_urls": [
-            "https://github.com/congthucvietnam/congthucviet/releases/download/v0.01.20261111/Setup_CongThucViet_v0.01_Stable_11.11.2026.exe",
-            "https://github.com/congthucvietnam/congthucviet/releases/download/v0.01.20261111/Setup_CongThucViet_v0.01_Stable_11.11.2026.zip"
-        ]
-    },
-    "rollout": {
-        "enabled": true,
-        "percentage": 100
-    },
-    "policy": {
-        "blocked_versions": [],
-        "mandatory": true
-    },
-    "changelog": {
-        "vi": [
-            "Bản phát hành Ổn Định v0.01.20261111 cho Giáo viên toàn quốc",
-            "Tối ưu hóa Batch Conversion Studio: Chọn đa thư mục (Windows Shell Native COM IFileOpenDialog)",
-            "Đột phá Zero-Pandoc: Bóc tách tài liệu và trích xuất đề thi siêu tốc bằng OpenXML DOM thuần",
-            "Tích hợp GeoGebra Studio 2D/3D Hybrid chính hãng, bảo toàn 100% màu sắc và nét vẽ",
-            "Trình vẽ hình & biên tập vector SVG SGK chuẩn GDPT 2018",
-            "Soạn thảo công thức MathType OLE 7.0 (DSMT4) 2 chiều hoàn hảo cho Word và PowerPoint"
-        ]
-    }
+  "schema_version": 2,
+  "product": "CongThucViet",
+  "channel": "stable",
+  "version": "1.02.20261128",
+  "version_display": "1.02 (Bản Ổn Định Chính Thức - 28/11/2026)",
+  "version_code": 20261128,
+  "release_date": "2026-11-28T13:01:36Z",
+  "min_supported_word": "2013",
+  "min_supported_os": "Windows 10",
+  "key_id": "ctv-release-202611",
+  "key_rotation": {
+    "statement_b64": "eyJhbGdvcml0aG0iOiJFQ0RTQS1QMjU2LVNIQTI1NiIsImtleV9pZCI6ImN0di1yZWxlYXNlLTIwMjYxMSIsInB1YmxpY19rZXlfeHlfYjY0IjoiNk1BUk1rbUoreVBNTHhRK0x4YUdOeWYzR1lDdVd3SEpWclIyMHcvWVBteXRBcGU3TGJCZXBhanFEWTJLMzF0aXFnTFNxdm4vcnZvUkRCVC9EOXpiTVE9PSIsInNjaGVtYSI6MX0=",
+    "root_sig_b64": "3+tTWf7SWDHAPase3WR06hRVjM+kTMAFegKrsxaLR8OvA2pj45xivEqpvVM3fVyESChQS4jWiYbITVtHzUAXjA=="
+  },
+  "expires_at": "2027-11-28T13:01:35Z",
+  "v3_package": {
+    "filename": "CongThucViet_App_v1.02_Stable_28.11.2026.zip",
+    "size_bytes": 7057709,
+    "sha256": "d369f6eb725281dd3849217e005eb54d9ec6739381c9a43210eed2b4adeb3b24",
+    "minimum_bootstrapper_version": "1.0.0",
+    "minimum_updater_version": "1.0.0",
+    "download_urls": [
+      "https://ctv.thaycoai.io.vn/releases/v1.02.20261128/CongThucViet_App_v1.02_Stable_28.11.2026.zip?_sha=d369f6eb",
+      "https://github.com/congthucvietnam/congthucviet/releases/download/v1.02.20261128/CongThucViet_App_v1.02_Stable_28.11.2026.zip"
+    ]
+  },
+  "installer": {
+    "filename": "Setup_CongThucViet_v1.02_Stable_28.11.2026.exe",
+    "size_bytes": 98816,
+    "sha256": "576f050bbd31f709107b864f033c05a3c2688c4d89247c46b345eb9ba8997d65",
+    "authenticode_required": false,
+    "authenticode_thumbprint": "",
+    "download_urls": [
+      "https://ctv.thaycoai.io.vn/releases/v1.02.20261128/Setup_CongThucViet_v1.02_Stable_28.11.2026.exe?_sha=576f050b",
+      "https://github.com/congthucvietnam/congthucviet/releases/download/v1.02.20261128/Setup_CongThucViet_v1.02_Stable_28.11.2026.exe"
+    ]
+  },
+  "changelog": {
+    "vi": [
+      "Phát hành v1.02 (28/11/2026) đồng bộ ổn định giữa nhánh Dev và Main",
+      "Nâng cấp trình biên tập công thức tự động nhận diện cỡ chữ ngữ cảnh (CAET) khớp văn bản Word",
+      "Sửa triệt để định dạng kích thước công thức hàng loạt (FormatEquationsForm) và co giãn đa DPI cho Batch Studio",
+      "Khắc phục chuyển đổi Selection sang OMML, chống treo kết nối Word và bổ sung chú thích Ctrl + Enter ở chế độ Mini",
+      "Studio 3.1 Tương Tự: thêm thanh trượt Biến đổi ngữ cảnh 0-100% kèm kiểm soát kiến thức GDPT 2018",
+      "Nâng cấp kiến trúc phát hành & tự động cập nhật Release v3 (Frozen Bootstrapper + Signed ZIP ECDSA-P256 + LocalAppData)"
+    ]
+  },
+  "policy": {
+    "blocked_versions": [],
+    "mandatory": true
+  }
 }
