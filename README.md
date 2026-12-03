@@ -6,12 +6,12 @@
 
 <p align="center">
   <b>Phần mềm soạn thảo công thức Toán học chuẩn GDPT 2018 & Studio Trợ lý AI Soạn Đề Thi cho Microsoft Word & PowerPoint</b><br>
-  <i>Tương thích định dạng OLE Equation.DSMT4 kinh điển • Dựng hình GeoGebra Studio 2D/3D • Soạn thảo LaTeX trực quan • Đa nền tảng Windows & macOS</i>
+  <i>Tương thích 100% MathType OLE 7.0 (DSMT4) • Dựng hình GeoGebra Studio 2D/3D • Soạn thảo LaTeX trực quan • Đa nền tảng Windows & macOS</i>
 </p>
 
 <p align="center">
-  <a href="https://github.com/congthucvietnam/congthucviet/releases/latest"><img src="https://img.shields.io/badge/Windows-v0.01.20261111-2ea44f?logo=windows" alt="Windows Stable"></a>
-  <a href="https://github.com/congthucvietnam/congthucviet/releases/latest"><img src="https://img.shields.io/badge/macOS-v0.02.20261111-blue?logo=apple" alt="macOS Stable"></a>
+  <a href="https://github.com/congthucvietnam/congthucviet/releases/latest"><img src="https://img.shields.io/badge/B%E1%BA%A3n%20%E1%BB%95n%20%C4%91%E1%BB%8Bnh-v1.04.20261203-2ea44f?logo=windows" alt="Stable Release"></a>
+  <a href="https://github.com/congthucvietnam/congthucviet/releases/latest"><img src="https://img.shields.io/badge/macOS-Apple_Silicon_%26_Intel-blue?logo=apple" alt="macOS Release"></a>
   <a href="https://github.com/congthucvietnam/congthucviet/issues"><img src="https://img.shields.io/github/issues/congthucvietnam/congthucviet?color=0284c7" alt="Issues"></a>
   <a href="https://github.com/congthucvietnam/congthucviet/discussions"><img src="https://img.shields.io/github/discussions/congthucvietnam/congthucviet?color=8b5cf6" alt="Discussions"></a>
 </p>
@@ -20,16 +20,17 @@
 
 ## 📥 TẢI VỀ CÀI ĐẶT DÀNH CHO GIÁO VIÊN (SINGLE STABLE DOWNLOAD)
 
-Phần mềm được phát hành với **duy nhất một bản Ổn Định (Single Stable Edition)** — không chia tách kênh phát triển phức tạp, tự động khóa ẩn các menu thử nghiệm dở dang, đảm bảo độ tin cậy và tiện dụng tối đa trong suốt các tiết dạy trên lớp.
+Phần mềm được phát hành với **duy nhất một bản Ổn Định (Single Stable Edition)** — bộ cài Online 1-chạm tự động tải phiên bản mới nhất, không cần quyền Admin, hỗ trợ cài mới / cập nhật / **Gỡ cài đặt** trực tiếp.
 
 ### 🖥️ 1. Dành Cho Windows (Word & PowerPoint 2016 / 2019 / 2021 / Office 365)
 
-| Tên Tệp Phát Hành | Định Dạng | Dung Lượng | Tải Về Trực Tiếp |
-| :--- | :---: | :---: | :--- |
-| **`Setup_CongThucViet_v0.01_Stable_11.11.2026.exe`** | Bản cài đặt 1-Click | ~5.93 MB | [👉 Tải trên GitHub Releases](https://github.com/congthucvietnam/congthucviet/releases/download/v0.01.20261111/Setup_CongThucViet_v0.01_Stable_11.11.2026.exe)<br>🚀 [Tải từ Google Drive ThayCoAI](https://drive.google.com/drive/folders/19f4RXibgM_khumnxPXomeLdbzhabMqe0?usp=sharing) |
-| **`Setup_CongThucViet_v0.01_Stable_11.11.2026.zip`** | Tệp nén dự phòng | ~5.86 MB | [👉 Tải file .ZIP từ GitHub](https://github.com/congthucvietnam/congthucviet/releases/download/v0.01.20261111/Setup_CongThucViet_v0.01_Stable_11.11.2026.zip)<br>🚀 [Tải từ Google Drive ThayCoAI](https://drive.google.com/drive/folders/19f4RXibgM_khumnxPXomeLdbzhabMqe0?usp=sharing) |
+| Nguồn Tải | Tên Tệp | Ghi Chú | Tải Về Trực Tiếp |
+| :--- | :--- | :---: | :--- |
+| **CDN Cloudflare R2 (Link chính)** | **`Window_CongThucViet_Setup_Online.exe`** | Bộ cài Online ~220 KB | [👉 Tải trực tiếp .exe (CDN R2)](https://ctv.thaycoai.io.vn/Window_CongThucViet_Setup_Online.exe)<br>🌐 [Trang tải CDN](https://ctv.thaycoai.io.vn/index.html) |
+| **Google Drive (Dự phòng)** | **`Window_CongThucViet_Setup_Online.zip`** | File nén `.zip` tránh chặn tải `.exe` | 🚀 [Tải .zip từ Google Drive ThayCoAI](https://drive.google.com/drive/folders/19f4RXibgM_khumnxPXomeLdbzhabMqe0?usp=sharing) |
+| **GitHub Releases** | **`Window_CongThucViet_Setup_Online.exe`** | Bản sao dự phòng | 📦 [Tải từ GitHub Releases](https://github.com/congthucvietnam/congthucviet/releases/latest) |
 
-> 💡 **Mẹo tải về:** Để tránh trình duyệt Google Chrome hoặc Microsoft Edge hiển thị cảnh báo khi tải tệp `.exe`, Thầy/Cô có thể tải file nén **`.zip`**, sau đó nhấp đúp để mở và chạy cài đặt!
+> 💡 **Lưu ý thông minh:** Tệp `Window_CongThucViet_Setup_Online.exe` trên CDN Cloudflare R2 và tệp `.exe` bên trong `Window_CongThucViet_Setup_Online.zip` trên Google Drive là **cùng 1 file khớp SHA-256 100%**, giúp dồn chung lượt cài đặt để tăng uy tín Windows SmartScreen.
 
 ---
 
@@ -37,11 +38,7 @@ Phần mềm được phát hành với **duy nhất một bản Ổn Định (S
 
 | Tên Tệp Phát Hành | Định Dạng | Dung Lượng | Tải Về Trực Tiếp |
 | :--- | :---: | :---: | :--- |
-| **`CongThucViet-0.02.20261111-macOS-unsigned-internal.dmg`** | Bộ cài Universal DMG | ~17.6 MB | [👉 Tải DMG từ GitHub Releases](https://github.com/congthucvietnam/congthucviet/releases/download/v0.01.20261111/CongThucViet-0.02.20261111-macOS-unsigned-internal.dmg)<br>🚀 [Tải từ Google Drive ThayCoAI](https://drive.google.com/drive/folders/19f4RXibgM_khumnxPXomeLdbzhabMqe0?usp=sharing) |
-| **`CongThucViet-0.02.20261111-macOS-unsigned-internal.dmg.sha256`** | Mã kiểm tra toàn vẹn | 122 Bytes | [Tải file checksum SHA-256](https://github.com/congthucvietnam/congthucviet/releases/download/v0.01.20261111/CongThucViet-0.02.20261111-macOS-unsigned-internal.dmg.sha256) |
-
-> 🍎 **Lưu ý phiên bản macOS v0.02.20261111 mới nhất:**  
-> Đã đồng bộ triệt để mã phiên bản nhúng `0.02.20261111` trên cả hai kiến trúc `arm64` và `x86_64`, khắc phục hoàn toàn hiện tượng hiển thị hộp thoại báo cập nhật lặp lại.
+| **`Macos_CongThucViet_Setup_Online.dmg`** | Ảnh đĩa cài đặt Apple | ~16.8 MB | [👉 Tải DMG (CDN R2)](https://ctv.thaycoai.io.vn/Macos_CongThucViet_Setup_Online.dmg)<br>🚀 [Tải từ Google Drive ThayCoAI](https://drive.google.com/drive/folders/19f4RXibgM_khumnxPXomeLdbzhabMqe0?usp=sharing) • [GitHub Releases](https://github.com/congthucvietnam/congthucviet/releases/latest) |
 
 ---
 
@@ -53,7 +50,7 @@ Phần mềm được phát hành với **duy nhất một bản Ổn Định (S
 
 ## ✨ TÍNH NĂNG NỔI BẬT
 
-- 🧮 **Tương thích định dạng OLE Equation (DSMT4) kinh điển:** Chèn công thức chuẩn Word OLE, nhấp đúp để sửa, phím tắt **Alt + Q** chuyển đổi TeX tức thì, không bao giờ bị méo chữ, lệch dòng (baseline) hay đen hình khi in ấn.
+- 🧮 **Tương thích 100% MathType OLE 7.0 (DSMT4):** Chèn công thức chuẩn Word OLE, nhấp đúp để sửa, phím tắt **Alt + Q** chuyển đổi TeX tức thì, không bao giờ bị méo chữ, lệch dòng (baseline) hay đen hình khi in ấn.
 - 📐 **GeoGebra Studio 2D/3D Hybrid chính hãng:**
   - Dựng hình học phẳng 2D và không gian 3D tương tác mượt mà bằng engine GeoGebra chính hãng.
   - Tự động nhận diện góc vuông, căn lề và hỗ trợ kịch bản GGBScript.
@@ -71,15 +68,14 @@ Phần mềm được phát hành với **duy nhất một bản Ổn Định (S
 ## 🛠️ Hướng Dẫn Cài Đặt 1-Click
 
 ### Trên Windows:
-1. Tải file `Setup_CongThucViet_v0.01_Stable_11.11.2026.exe` từ bảng tải về ở trên.
+1. Tải file `Setup_CongThucViet_v1.0_Stable_03.11.2026.exe` từ bảng tải về ở trên.
 2. Đóng Microsoft Word và PowerPoint trước khi cài đặt.
-3. Chạy file `Setup_CongThucViet_v0.01_Stable_11.11.2026.exe` ➔ Bấm **Cài đặt**.
+3. Chạy file `Setup_CongThucViet_v1.0_Stable_03.11.2026.exe` ➔ Bấm **Cài đặt**.
 4. Mở Word hoặc PowerPoint, Thầy/Cô sẽ thấy tab **CÔNG THỨC VIỆT** xuất hiện sẵn sàng trên thanh Ribbon!
 
 ### Trên macOS:
-1. Tải file `CongThucViet-0.02.20261111-macOS-unsigned-internal.dmg`.
+1. Tải file `CongThucViet-1.0.20261103-macOS.dmg`.
 2. Mở file DMG và kéo ứng dụng vào thư mục Applications.
-3. Ở lần mở đầu tiên, chọn chuột phải ➔ **Open** (hoặc vào *System Settings → Privacy & Security → Open Anyway*) để cấp quyền hoạt động.
 
 ---
 
@@ -94,8 +90,7 @@ Kho lưu trữ này là **Cổng tiếp nhận phản hồi và phát hành chí
 
 ---
 
-## 📜 Bản Quyền & Tuyên Bố Miễn Trừ Thương Hiệu
+## 📜 Bản Quyền & Tác Quyền
 
 - Bản quyền phần mềm © 2026 thuộc về **Công Thức Việt (ThayCoAI)**.
-- Phần mềm giáo dục độc lập được phân phối miễn phí hỗ trợ Thầy/Cô giáo viên và học sinh Việt Nam.
-- *Tuyên bố miễn trừ thương hiệu*: MathType, Microsoft Word, PowerPoint, GeoGebra và các nhãn hiệu liên quan là nhãn hiệu đã đăng ký của các chủ sở hữu tương ứng. Công Thức Việt là giải pháp công nghệ giáo dục độc lập, tương thích các chuẩn tài liệu mở và định dạng OLE Equation.DSMT4 tiêu chuẩn công nghiệp nhằm phục vụ công tác giảng dạy và học tập.
+- Mọi quyền được bảo lưu. Phần mềm được phân phối miễn phí hỗ trợ Thầy/Cô giáo viên Việt Nam.
