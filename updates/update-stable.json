@@ -2,10 +2,10 @@
   "schema_version": 2,
   "product": "CongThucViet",
   "channel": "stable",
-  "version": "1.03.20261130",
-  "version_display": "1.03 (Bản Ổn Định Chính Thức - 30/11/2026)",
-  "version_code": 20261130,
-  "release_date": "2026-11-30T18:26:20Z",
+  "version": "1.04.20261203",
+  "version_display": "1.04 (Bản Ổn Định Chính Thức - 03/12/2026)",
+  "version_code": 20261203,
+  "release_date": "2026-12-03T08:22:42Z",
   "min_supported_word": "2013",
   "min_supported_os": "Windows 10",
   "key_id": "ctv-release-202611",
@@ -13,35 +13,35 @@
     "statement_b64": "eyJhbGdvcml0aG0iOiJFQ0RTQS1QMjU2LVNIQTI1NiIsImtleV9pZCI6ImN0di1yZWxlYXNlLTIwMjYxMSIsInB1YmxpY19rZXlfeHlfYjY0IjoiNk1BUk1rbUoreVBNTHhRK0x4YUdOeWYzR1lDdVd3SEpWclIyMHcvWVBteXRBcGU3TGJCZXBhanFEWTJLMzF0aXFnTFNxdm4vcnZvUkRCVC9EOXpiTVE9PSIsInNjaGVtYSI6MX0=",
     "root_sig_b64": "3+tTWf7SWDHAPase3WR06hRVjM+kTMAFegKrsxaLR8OvA2pj45xivEqpvVM3fVyESChQS4jWiYbITVtHzUAXjA=="
   },
-  "expires_at": "2027-11-30T18:26:18Z",
+  "expires_at": "2027-12-03T08:22:41Z",
   "v3_package": {
-    "filename": "CongThucViet_App_v1.03_Stable_30.11.2026.zip",
-    "size_bytes": 8766501,
-    "sha256": "52ac01ebd85771f1adb56eb09c50578421dab2b758bf220683f6be58fa24da5a",
+    "filename": "CongThucViet_App_v1.04_Stable_03.12.2026.zip",
+    "size_bytes": 8956001,
+    "sha256": "11a26e78ee7a548ab090374b8596649e1a211673fce2d379a9aedeba3843a65f",
     "minimum_bootstrapper_version": "1.0.0",
     "minimum_updater_version": "1.0.0",
     "download_urls": [
-      "https://ctv.thaycoai.io.vn/releases/v1.03.20261130/CongThucViet_App_v1.03_Stable_30.11.2026.zip?_sha=52ac01eb",
-      "https://github.com/congthucvietnam/congthucviet/releases/download/v1.03.20261130/CongThucViet_App_v1.03_Stable_30.11.2026.zip"
+      "https://ctv.thaycoai.io.vn/releases/v1.04.20261203/CongThucViet_App_v1.04_Stable_03.12.2026.zip?_sha=11a26e78",
+      "https://github.com/congthucvietnam/congthucviet/releases/download/v1.04.20261203/CongThucViet_App_v1.04_Stable_03.12.2026.zip"
     ]
   },
   "installer": {
-    "filename": "Setup_CongThucViet_v1.03_Stable_30.11.2026.exe",
+    "filename": "Setup_CongThucViet_v1.04_Stable_03.12.2026.exe",
     "size_bytes": 222208,
     "sha256": "82af9cec00ab6a822d06623b01526532303a7b7e679058560cecf92a70856de7",
     "authenticode_required": false,
     "authenticode_thumbprint": "",
     "download_urls": [
-      "https://ctv.thaycoai.io.vn/releases/v1.03.20261130/Setup_CongThucViet_v1.03_Stable_30.11.2026.exe?_sha=82af9cec",
-      "https://github.com/congthucvietnam/congthucviet/releases/download/v1.03.20261130/Setup_CongThucViet_v1.03_Stable_30.11.2026.exe"
+      "https://ctv.thaycoai.io.vn/releases/v1.04.20261203/Setup_CongThucViet_v1.04_Stable_03.12.2026.exe?_sha=82af9cec",
+      "https://github.com/congthucvietnam/congthucviet/releases/download/v1.04.20261203/Setup_CongThucViet_v1.04_Stable_03.12.2026.exe"
     ]
   },
   "changelog": {
     "vi": [
-      "Phát hành v1.03 (30/11/2026) đồng bộ đầy đủ thương hiệu ThayCoAI_CongThucViet trên Word, PowerPoint, Companion và Bộ cài",
-      "Khắc phục triệt để lỗi treo giao diện Word STA: tăng tốc chuyển đổi toàn tài liệu & vùng chọn (<1s tương tác), Mixer UI <90ms, hỗ trợ nút Hủy",
-      "Sửa lỗi CtvUpdater.exe tự ghi đè khi cài lại/cập nhật cùng phiên bản và chặn vòng lặp cập nhật bắt buộc khi chuyển DEV sang STABLE",
-      "Tích hợp kiểm tra chẩn đoán Doctor_CongThucViet.exe, kiểm tra VSTO Runtime / WebView2 Runtime và hardening đường dẫn nạp add-in"
+      "Phát hành v1.04 (03/12/2026): Cắt sát SVG chuẩn xác cho cả cung tròn Elliptical Arc (A/a), Bézier và xem trước Studio 3.1/Exam không mất chi tiết hay dư khoảng trống",
+      "Tự động chuẩn hóa xuống dòng \\n cho toàn bộ khối Kiến thức cần nhớ, Phương pháp giải, mô tả và câu hỏi phẳng khi xuất Đề cương ôn tập / Đề thi .docx",
+      "Chuyển đổi công thức hai chiều MathType OLE <-> PowerPoint OMML nhanh chuẩn OpenXML (v1.3) & nâng cấp bảo mật AST toán học, GeoGebra Studio, OnlineExamBridge",
+      "Chuẩn hóa thư mục Google Drive phát hành 2 file cài đặt 1-chạm ngoài bìa: Window_CongThucViet_Setup_Online.exe và Macos_CongThucViet_Setup_Online.dmg"
     ]
   },
   "policy": {
