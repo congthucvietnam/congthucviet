@@ -7,13 +7,13 @@
   "version": "0.05.20261113-dev",
   "version_code": 20261113,
   "minimum_macos": "12.0",
-  "release_date": "2026-12-03T10:16:37Z",
+  "release_date": "2026-12-03T17:26:01Z",
   "key_id": "ctv-release-202611",
   "key_rotation": {
     "statement_b64": "eyJhbGdvcml0aG0iOiJFQ0RTQS1QMjU2LVNIQTI1NiIsImtleV9pZCI6ImN0di1yZWxlYXNlLTIwMjYxMSIsInB1YmxpY19rZXlfeHlfYjY0IjoiNk1BUk1rbUoreVBNTHhRK0x4YUdOeWYzR1lDdVd3SEpWclIyMHcvWVBteXRBcGU3TGJCZXBhanFEWTJLMzF0aXFnTFNxdm4vcnZvUkRCVC9EOXpiTVE9PSIsInNjaGVtYSI6MX0=",
     "root_sig_b64": "3+tTWf7SWDHAPase3WR06hRVjM+kTMAFegKrsxaLR8OvA2pj45xivEqpvVM3fVyESChQS4jWiYbITVtHzUAXjA=="
   },
-  "expires_at": "2027-12-03T10:16:36Z",
+  "expires_at": "2027-12-03T17:25:59Z",
   "code_signing": {
     "developer_id": false,
     "notarized": false,
@@ -25,8 +25,8 @@
     "size_bytes": 17654961,
     "sha256": "0f3c20a32de9726dc80441d69cfcbc7f40d377529754c45909860a5342073e80",
     "download_urls": [
-      "https://ctv.thaycoai.io.vn/releases/v1.04.20261203/CongThucViet-0.05.20261113-macOS-unsigned-internal.dmg",
-      "https://github.com/congthucvietnam/congthucviet/releases/download/v1.04.20261203/CongThucViet-0.05.20261113-macOS-unsigned-internal.dmg"
+      "https://ctv.thaycoai.io.vn/releases/v1.04.20261204/CongThucViet-0.05.20261113-macOS-unsigned-internal.dmg",
+      "https://github.com/congthucvietnam/congthucviet/releases/download/v1.04.20261204/CongThucViet-0.05.20261113-macOS-unsigned-internal.dmg"
     ]
   }
 }
