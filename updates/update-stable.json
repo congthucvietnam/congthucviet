@@ -5,7 +5,7 @@
   "version": "1.04.20261203",
   "version_display": "1.04 (Bản Ổn Định Chính Thức - 03/12/2026)",
   "version_code": 20261203,
-  "release_date": "2026-12-03T08:25:32Z",
+  "release_date": "2026-12-03T08:30:31Z",
   "min_supported_word": "2013",
   "min_supported_os": "Windows 10",
   "key_id": "ctv-release-202611",
@@ -13,15 +13,15 @@
     "statement_b64": "eyJhbGdvcml0aG0iOiJFQ0RTQS1QMjU2LVNIQTI1NiIsImtleV9pZCI6ImN0di1yZWxlYXNlLTIwMjYxMSIsInB1YmxpY19rZXlfeHlfYjY0IjoiNk1BUk1rbUoreVBNTHhRK0x4YUdOeWYzR1lDdVd3SEpWclIyMHcvWVBteXRBcGU3TGJCZXBhanFEWTJLMzF0aXFnTFNxdm4vcnZvUkRCVC9EOXpiTVE9PSIsInNjaGVtYSI6MX0=",
     "root_sig_b64": "3+tTWf7SWDHAPase3WR06hRVjM+kTMAFegKrsxaLR8OvA2pj45xivEqpvVM3fVyESChQS4jWiYbITVtHzUAXjA=="
   },
-  "expires_at": "2027-12-03T08:25:31Z",
+  "expires_at": "2027-12-03T08:30:29Z",
   "v3_package": {
     "filename": "CongThucViet_App_v1.04_Stable_03.12.2026.zip",
     "size_bytes": 8956001,
-    "sha256": "f9d91bb0454914d5ec96a9609417d3e40016b252e5ac27a3c7d6dbb76a839b07",
+    "sha256": "491a54a2ec05397642118a09933a16da3a125b8510f975fef2219827c2b54d02",
     "minimum_bootstrapper_version": "1.0.0",
     "minimum_updater_version": "1.0.0",
     "download_urls": [
-      "https://ctv.thaycoai.io.vn/releases/v1.04.20261203/CongThucViet_App_v1.04_Stable_03.12.2026.zip?_sha=f9d91bb0",
+      "https://ctv.thaycoai.io.vn/releases/v1.04.20261203/CongThucViet_App_v1.04_Stable_03.12.2026.zip?_sha=491a54a2",
       "https://github.com/congthucvietnam/congthucviet/releases/download/v1.04.20261203/CongThucViet_App_v1.04_Stable_03.12.2026.zip"
     ]
   },
