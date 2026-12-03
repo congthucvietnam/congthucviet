@@ -2,10 +2,10 @@
   "schema_version": 2,
   "product": "CongThucViet",
   "channel": "stable",
-  "version": "1.04.20261203",
-  "version_display": "1.04 (Bản Ổn Định Chính Thức - 03/12/2026)",
-  "version_code": 20261203,
-  "release_date": "2026-12-03T10:16:37Z",
+  "version": "1.04.20261204",
+  "version_display": "1.04 (Bản Ổn Định Chính Thức - 04/12/2026)",
+  "version_code": 20261204,
+  "release_date": "2026-12-03T17:26:01Z",
   "min_supported_word": "2013",
   "min_supported_os": "Windows 10",
   "key_id": "ctv-release-202611",
@@ -13,16 +13,16 @@
     "statement_b64": "eyJhbGdvcml0aG0iOiJFQ0RTQS1QMjU2LVNIQTI1NiIsImtleV9pZCI6ImN0di1yZWxlYXNlLTIwMjYxMSIsInB1YmxpY19rZXlfeHlfYjY0IjoiNk1BUk1rbUoreVBNTHhRK0x4YUdOeWYzR1lDdVd3SEpWclIyMHcvWVBteXRBcGU3TGJCZXBhanFEWTJLMzF0aXFnTFNxdm4vcnZvUkRCVC9EOXpiTVE9PSIsInNjaGVtYSI6MX0=",
     "root_sig_b64": "3+tTWf7SWDHAPase3WR06hRVjM+kTMAFegKrsxaLR8OvA2pj45xivEqpvVM3fVyESChQS4jWiYbITVtHzUAXjA=="
   },
-  "expires_at": "2027-12-03T10:16:36Z",
+  "expires_at": "2027-12-03T17:25:59Z",
   "v3_package": {
-    "filename": "CongThucViet_App_v1.04_Stable_03.12.2026.zip",
-    "size_bytes": 8957842,
-    "sha256": "a91f633ba71ab80a50748b65fb0ba2c8b3aa015097c1b7d7b8c8075f290767fe",
+    "filename": "CongThucViet_App_v1.04_Stable_04.12.2026.zip",
+    "size_bytes": 8973159,
+    "sha256": "5b49deadbfbe3c3350cef8a11c3070ed929908b7090a9fe2f9005293caefa2a3",
     "minimum_bootstrapper_version": "1.0.0",
     "minimum_updater_version": "1.0.0",
     "download_urls": [
-      "https://ctv.thaycoai.io.vn/releases/v1.04.20261203/CongThucViet_App_v1.04_Stable_03.12.2026.zip?_sha=a91f633b",
-      "https://github.com/congthucvietnam/congthucviet/releases/download/v1.04.20261203/CongThucViet_App_v1.04_Stable_03.12.2026.zip"
+      "https://ctv.thaycoai.io.vn/releases/v1.04.20261204/CongThucViet_App_v1.04_Stable_04.12.2026.zip?_sha=5b49dead",
+      "https://github.com/congthucvietnam/congthucviet/releases/download/v1.04.20261204/CongThucViet_App_v1.04_Stable_04.12.2026.zip"
     ]
   },
   "installer": {
@@ -33,11 +33,12 @@
     "authenticode_thumbprint": "",
     "download_urls": [
       "https://ctv.thaycoai.io.vn/Window_CongThucViet_Setup_Online.exe?_sha=58911ef6",
-      "https://github.com/congthucvietnam/congthucviet/releases/download/v1.04.20261203/Window_CongThucViet_Setup_Online.exe"
+      "https://github.com/congthucvietnam/congthucviet/releases/download/v1.04.20261204/Window_CongThucViet_Setup_Online.exe"
     ]
   },
   "changelog": {
     "vi": [
+      "Cập nhật bổ sung v1.04 (04/12/2026): Bổ sung đầy đủ share_online_exam.html (Chia sẻ Đề Thi & Game Lớp Học) vào gói cài đặt/cập nhật, thêm chế độ Studio 3.1 Hybrid (Word + Độc lập) và tối ưu căn hình Square bên phải theo từng câu",
       "Phát hành v1.04 (03/12/2026): Cắt sát SVG chuẩn xác cho cả cung tròn Elliptical Arc (A/a), Bézier và xem trước Studio 3.1/Exam không mất chi tiết hay dư khoảng trống",
       "Tự động chuẩn hóa xuống dòng \\n cho toàn bộ khối Kiến thức cần nhớ, Phương pháp giải, mô tả và câu hỏi phẳng khi xuất Đề cương ôn tập / Đề thi .docx",
       "Chuyển đổi công thức hai chiều MathType OLE <-> PowerPoint OMML nhanh chuẩn OpenXML (v1.3) & nâng cấp bảo mật AST toán học, GeoGebra Studio, OnlineExamBridge",
