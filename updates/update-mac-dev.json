@@ -7,13 +7,13 @@
   "version": "0.05.20261113-dev",
   "version_code": 20261113,
   "minimum_macos": "12.0",
-  "release_date": "2026-12-09T07:52:21Z",
+  "release_date": "2026-12-09T08:25:24Z",
   "key_id": "ctv-release-202611",
   "key_rotation": {
     "statement_b64": "eyJhbGdvcml0aG0iOiJFQ0RTQS1QMjU2LVNIQTI1NiIsImtleV9pZCI6ImN0di1yZWxlYXNlLTIwMjYxMSIsInB1YmxpY19rZXlfeHlfYjY0IjoiNk1BUk1rbUoreVBNTHhRK0x4YUdOeWYzR1lDdVd3SEpWclIyMHcvWVBteXRBcGU3TGJCZXBhanFEWTJLMzF0aXFnTFNxdm4vcnZvUkRCVC9EOXpiTVE9PSIsInNjaGVtYSI6MX0=",
     "root_sig_b64": "3+tTWf7SWDHAPase3WR06hRVjM+kTMAFegKrsxaLR8OvA2pj45xivEqpvVM3fVyESChQS4jWiYbITVtHzUAXjA=="
   },
-  "expires_at": "2027-12-09T07:52:19Z",
+  "expires_at": "2027-12-09T08:25:22Z",
   "code_signing": {
     "developer_id": false,
     "notarized": false,
