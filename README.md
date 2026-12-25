@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/congthucvietnam/congthucviet/releases/latest"><img src="https://img.shields.io/badge/B%E1%BA%A3n%20%E1%BB%95n%20%C4%91%E1%BB%8Bnh-v1.04.20261203-2ea44f?logo=windows" alt="Stable Release"></a>
+  <a href="https://github.com/congthucvietnam/congthucviet/releases/latest"><img src="https://img.shields.io/badge/B%E1%BA%A3n%20%E1%BB%95n%20%C4%91%E1%BB%8Bnh-v1.06.20261225-2ea44f?logo=windows" alt="Stable Release"></a>
   <a href="https://github.com/congthucvietnam/congthucviet/releases/latest"><img src="https://img.shields.io/badge/macOS-Apple_Silicon_%26_Intel-blue?logo=apple" alt="macOS Release"></a>
   <a href="https://github.com/congthucvietnam/congthucviet/issues"><img src="https://img.shields.io/github/issues/congthucvietnam/congthucviet?color=0284c7" alt="Issues"></a>
   <a href="https://github.com/congthucvietnam/congthucviet/discussions"><img src="https://img.shields.io/github/discussions/congthucvietnam/congthucviet?color=8b5cf6" alt="Discussions"></a>
