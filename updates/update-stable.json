@@ -2,10 +2,10 @@
   "schema_version": 2,
   "product": "CongThucViet",
   "channel": "stable",
-  "version": "1.05.20261208",
-  "version_display": "1.05 (Bản Ổn Định Chính Thức - 08/12/2026)",
-  "version_code": 20261208,
-  "release_date": "2026-12-10T08:11:17Z",
+  "version": "1.06.20261225",
+  "version_display": "1.06 (Bản Ổn Định Chính Thức - 25/12/2026)",
+  "version_code": 20261225,
+  "release_date": "2026-12-25T11:40:24Z",
   "min_supported_word": "2013",
   "min_supported_os": "Windows 10",
   "key_id": "ctv-release-202611",
@@ -13,58 +13,45 @@
     "statement_b64": "eyJhbGdvcml0aG0iOiJFQ0RTQS1QMjU2LVNIQTI1NiIsImtleV9pZCI6ImN0di1yZWxlYXNlLTIwMjYxMSIsInB1YmxpY19rZXlfeHlfYjY0IjoiNk1BUk1rbUoreVBNTHhRK0x4YUdOeWYzR1lDdVd3SEpWclIyMHcvWVBteXRBcGU3TGJCZXBhanFEWTJLMzF0aXFnTFNxdm4vcnZvUkRCVC9EOXpiTVE9PSIsInNjaGVtYSI6MX0=",
     "root_sig_b64": "3+tTWf7SWDHAPase3WR06hRVjM+kTMAFegKrsxaLR8OvA2pj45xivEqpvVM3fVyESChQS4jWiYbITVtHzUAXjA=="
   },
-  "expires_at": "2027-12-10T08:11:15Z",
+  "expires_at": "2027-12-25T11:40:22Z",
   "v3_package": {
-    "filename": "CongThucViet_App_v1.05_Stable_08.12.2026.zip",
-    "size_bytes": 10067458,
-    "sha256": "7c9ccb5e8ce79e5ff2b838ac79db5c74d758c8123707d697231d6485d2005535",
+    "filename": "CongThucViet_App_v1.06_Stable_25.12.2026.zip",
+    "size_bytes": 14319786,
+    "sha256": "858bb48b5b2485e2604a7c70ef37b2ccc91dd82842195cc7e538286bce6ff36f",
     "minimum_bootstrapper_version": "1.0.0",
     "minimum_updater_version": "1.0.0",
     "download_urls": [
-      "https://ctv.thaycoai.io.vn/releases/v1.05.20261208/CongThucViet_App_v1.05_Stable_08.12.2026.zip?_sha=7c9ccb5e",
-      "https://github.com/congthucvietnam/congthucviet/releases/download/v1.05.20261208/CongThucViet_App_v1.05_Stable_08.12.2026.zip"
+      "https://ctv.thaycoai.io.vn/releases/v1.06.20261225/CongThucViet_App_v1.06_Stable_25.12.2026.zip?_sha=858bb48b",
+      "https://github.com/congthucvietnam/congthucviet/releases/download/v1.06.20261225/CongThucViet_App_v1.06_Stable_25.12.2026.zip"
     ]
   },
   "installer": {
     "filename": "Window_CongThucViet_Setup_Online.exe",
-    "size_bytes": 225792,
-    "sha256": "58911ef694a6007dcb2463d6fb4e657d658fbc9fed9a67846a65f07c99641407",
+    "size_bytes": 226304,
+    "sha256": "91a965abff2e59e7364707f309ac246ba3eb6152c43bb783d64b179b6985eb5a",
     "authenticode_required": false,
     "authenticode_thumbprint": "",
     "download_urls": [
-      "https://ctv.thaycoai.io.vn/Window_CongThucViet_Setup_Online.exe?_sha=58911ef6",
-      "https://github.com/congthucvietnam/congthucviet/releases/download/v1.05.20261208/Window_CongThucViet_Setup_Online.exe"
+      "https://ctv.thaycoai.io.vn/Window_CongThucViet_Setup_Online.exe?_sha=91a965ab",
+      "https://github.com/congthucvietnam/congthucviet/releases/download/v1.06.20261225/Window_CongThucViet_Setup_Online.exe"
     ]
   },
   "changelog": {
     "vi": [
-      "Tự đặt mật khẩu quản lý phòng thi dễ nhớ (Mới 1.05): Khi gửi đề từ Word hoặc Web, thầy cô có thể tự nhập mật khẩu quen dùng để sau này mở bảng điểm và chỉnh sửa cài đặt phòng thi mà không lo quên mã ngẫu nhiên, kèm sẵn 1 mã khôi phục dự phòng khi cần đặt lại mật khẩu.",
-      "Đặt mật khẩu vào thi mặc định chống người lạ vào quậy (Mới 1.05): Học sinh phải nhập đúng mật khẩu đề mới xem được câu hỏi và làm bài; nếu thầy cô đổi mật khẩu giữa buổi, học sinh chỉ cần nhập mật khẩu mới và toàn bộ bài đã chọn vẫn được giữ nguyên.",
-      "Bảo vệ phòng thi ổn định tối đa 250 lượt làm bài & dọn kết quả cũ (Mới 1.05): Phòng thi đủ 250 lượt sẽ tự thông báo khi đăng nhập để tránh quá tải giờ cao điểm; quản trị viên có thể xóa bớt bài nộp cũ nhưng vẫn giữ nguyên toàn bộ câu hỏi và hình vẽ của đề.",
-      "Chia sẻ đề cho đồng nghiệp dạy lớp khác không tốn thêm dung lượng (Mới 1.05): Khi chủ động tích chọn chia sẻ lúc xuất bản, thầy cô nhận 1 đường link riêng gửi đồng nghiệp mở phòng thi độc lập cho lớp mình (tối đa 10 lượt, thu hồi được bất kỳ lúc nào; học sinh không thể dùng mã đề để sao chép).",
-      "Tự động ngăn tạo đề rác và làm nghẽn phòng thi khi có nhiều truy cập bất thường (Mới 1.05): Hệ thống âm thầm kiểm tra người dùng thật khi mở phòng thi trên Web lẫn khi thầy cô bấm gửi 1 chạm ngay từ Word, giúp giờ kiểm tra diễn ra thông suốt.",
-      "Xem bảng xếp hạng thi đua trực tiếp sau khi nộp bài (Mới 1.05): Khi thầy cô bật tính năng xếp hạng, học sinh xem được thứ hạng cá nhân theo Khối/Lớp, danh hiệu giải I/II/III và Top 10 làm bài vừa cao điểm vừa nhanh nhất.",
-      "Soạn 1 đề Word — phát hành 1 chạm ra cả Thi Online, Trò chơi lớp học và Slide bài giảng: Giáo viên không phải nhập lại đề nhiều lần, chỉ bấm chia sẻ 1 lần để có đủ link và mã QR cho mọi hoạt động dạy học.",
-      "Mở 1 file Word có nhiều đề — tự động tách từng đề hoặc gộp chung 1 mã QR: Phù hợp khi thầy cô muốn phát nhiều mã đề khác nhau cho các nhóm học sinh hoặc gom nhiều đề luyện tập vào cùng 1 link.",
-      "Bấm đúp vào mã QR ngay trong Word để đổi link thi sang Trò chơi hoặc Slide: Tiện lợi khi thầy cô muốn tận dụng lại bộ đề vừa chiếu trên lớp thành bài kiểm tra về nhà chỉ bằng thao tác bấm đúp ảnh QR.",
-      "Chèn sẵn mã QR kèm logo vào đầu trang đề in & tự thu gọn ảnh cho học sinh load nhanh: Giúp phiếu giao bài chuyên nghiệp hơn khi in giấy và giúp học sinh dùng 4G yếu vẫn mở hình vẽ trong đề nhanh chóng, đồng thời khóa nút tránh bấm gửi trùng đề.",
-      "Biến đề Word thành bài trình chiếu mở được cả khi mất mạng ở lớp học: Xuất ra 1 file trình chiếu duy nhất mang đi dạy ở phòng máy không có Internet hoặc gửi link cho học sinh tự ôn bài tại nhà.",
-      "Bôi đen hàm số trong Word là tự vẽ sẵn Bảng biến thiên & Đồ thị chèn lại vào đề: Thay vì phải vẽ tay rời rạc, thầy cô chỉ bôi đen công thức hàm số để hệ thống dựng sẵn hình chuẩn kèm bảng giá trị đưa ngay vào Word.",
-      "Bấm nút chọn biểu thức mẫu trên bảng gõ công thức trực quan không cần nhớ cú pháp: Hỗ trợ thầy cô soạn và chỉnh sửa nhanh phân số, căn thức, tích phân, hệ phương trình ngay trên màn hình nhìn thấy trực tiếp.",
-      "Chuyển đề Word sang PowerPoint trình chiếu chuẩn màn hình rộng: Tự chia bố cục nhiều hình hợp lý, ngắt trang lời giải dài rõ ràng và tự đổi màu công thức cho nổi bật trên cả nền sáng lẫn nền tối.",
-      "Rà soát lỗi thiếu đáp án, sai phiếu tô trước khi trộn đề & xuất thẳng sang nền tảng thi phổ biến: Tự kiểm tra lỗi đề trước khi in trộn nhiều mã và hỗ trợ xuất sang định dạng nộp bài cho các hệ thống học trực tuyến phổ biến tại trường.",
-      "Kéo thả sẵn 32 hình mẫu Toán – Lý – Hóa & vẽ công thức phân tử hóa học sắc nét: Thầy cô chọn nhanh hình học, mạch điện, dụng cụ thí nghiệm hoặc gõ công thức cấu tạo hóa học để chèn ảnh nét căng vào giáo án Word.",
-      "Hỗ trợ đầy đủ 4 dạng câu hỏi chương trình mới kèm Tự luận và Điền khuyết kéo-thả: Học sinh làm trực tuyến trơn tru với Trắc nghiệm, Đúng/Sai nhiều ý chấm từng ý, Trả lời ngắn, Tự luận và kéo-thả điền chỗ trống.",
-      "Học sinh dễ dàng gõ công thức Toán trên cả điện thoại và máy tính khi làm bài tự luận: Tích hợp sẵn bàn phím toán học trên trang thi giúp các em nhập phân số, căn, mũ chính xác không lo sai ký tự.",
-      "Kiểm soát tên hoặc số thứ tự học sinh rõ ràng & hiển thị gọn nhẹ trên điện thoại: Học sinh phải nhập đúng số thứ tự hoặc họ tên đầy đủ khi vào thi; thanh chuyển 40 câu gói gọn 1 dòng, khóa hoàn toàn đáp án nếu giáo viên tắt chế độ xem lời giải.",
-      "10 Trò chơi tương tác khuấy động không khí lớp học cho mọi dạng câu hỏi: Chiếu máy chiếu hoặc cho cả lớp đua điểm trên điện thoại qua Ai là triệu phú, Vòng quay may mắn, Rung chuông vàng, Lật ô bí mật, Kéo co...",
-      "Chuyển nhanh giao diện Sáng / Tối dịu mắt cho cả Thầy cô và Học sinh: Giúp dạy và ôn bài buổi tối thoải mái hơn trên mọi màn hình làm bài, trò chơi và trình soạn thảo.",
-      "Chuyển đổi công thức từ tài liệu Word và nội dung AI copy sang công thức chuẩn, không vỡ khung hay lỗi font: Hạn chế tối đa lỗi mất nét gạch chéo rút gọn, ngoặc lệch hay sót ký tự lạ khi thầy cô tổng hợp đề từ nhiều nguồn.",
-      "Căn chỉnh hàng loạt hình ảnh thẳng hàng đẹp mắt cho đề dài & dùng ổn định cả khi mất mạng: Đóng gói đầy đủ công cụ ngay trên máy tính cá nhân để thầy cô soạn bài và chấm/trộn đề mượt mà mọi lúc mọi nơi."
+      "Cập nhật linh hoạt không làm gián đoạn dạy học (Mới 1.06): Khi có bản phát hành mới, thầy cô có thể bấm 'Để sau' để tiếp tục sử dụng đầy đủ mọi tính năng và không bị nhắc cập nhật lại trong suốt 1 tuần (7 ngày).",
+      "Làm đẹp đề thi nâng cao 2.2.8 với 360 mẫu trình bày (Mới 1.06): Tùy chỉnh linh hoạt khung tiêu đề, bảng biểu, câu hỏi, giữ nguyên cấu trúc chỉnh sửa trực tiếp trong Word mà không gây lỗi định dạng.",
+      "Trộn đề thông minh & gộp 2–6 file Word (Mới 1.06): Tự động kiểm tra trùng lặp câu hỏi, tối ưu phân bố đáp án, xuất thẳng bảng điểm QM2025/TNMaker2025/VTS12 và thư viện mã QR offline.",
+      "Studio 3.1 kiểm soát chuẩn chương trình GDPT 2018 & Chụp ảnh chấm bài / Slide 3.4–3.5 (Mới 1.06): Đảm bảo nội dung đề sinh bởi AI bám sát khung chương trình và hỗ trợ điền khuyết công thức 100%.",
+      "Nâng cấp lõi toán học & đồ họa offline (Mới 1.06): Giải mã MTEF đa năng, biên dịch TikZ/tkz-tab, đánh số phương trình tự động SEQ/REF, tương thích WPS Writer và nâng cấp SVG Studio bảo toàn nét vẽ.",
+      "Tự đặt mật khẩu quản lý phòng thi dễ nhớ & mật khẩu vào thi mặc định: Thầy cô có thể tự nhập mật khẩu quen dùng khi xuất bản đề kèm mã khôi phục dự phòng, giúp bảo vệ phòng thi chống người lạ vào quậy.",
+      "Chia sẻ đề cho đồng nghiệp dạy lớp khác & bảng xếp hạng thi đua trực tiếp: Tặng 1 đường link riêng cho đồng nghiệp mở phòng thi độc lập cho lớp mình (thu hồi được bất kỳ lúc nào) và xem Top 10 làm bài nhanh nhất.",
+      "Soạn 1 đề Word — phát hành 1 chạm ra cả Thi Online, 10 Trò chơi lớp học và Slide bài giảng: Hỗ trợ tách nhiều đề hoặc gộp chung 1 mã QR kèm logo ở đầu trang Word, bấm đúp vào QR để đổi nhanh sang Game/Slide.",
+      "Bôi đen hàm số trong Word để tự vẽ Bảng biến thiên & Đồ thị + bàn phím công thức trực quan: Dựng nhanh hình chuẩn SGK GDPT 2018 và xuất đề Word sang PowerPoint 16:9 tự đổi màu công thức theo nền Sáng/Tối.",
+      "Hỗ trợ đầy đủ 4 dạng câu hỏi chương trình mới kèm Tự luận, Điền khuyết & bộ chuyển đổi công thức chuẩn không lỗi font khi làm việc hoàn toàn offline."
     ]
   },
   "policy": {
     "blocked_versions": [],
-    "mandatory": true
+    "mandatory": false
   }
 }
