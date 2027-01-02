@@ -5,7 +5,7 @@
   "version": "1.06.20261225-dev",
   "version_display": "1.06 (Nhánh Dev - 25.12.2026)",
   "version_code": 20261225,
-  "release_date": "2026-12-25T11:40:24Z",
+  "release_date": "2027-01-02T15:33:24Z",
   "min_supported_word": "2013",
   "min_supported_os": "Windows 10",
   "key_id": "ctv-release-202611",
@@ -27,12 +27,12 @@
   },
   "installer": {
     "filename": "Window_CongThucViet_Setup_Online.exe",
-    "size_bytes": 226304,
-    "sha256": "91a965abff2e59e7364707f309ac246ba3eb6152c43bb783d64b179b6985eb5a",
+    "size_bytes": 228864,
+    "sha256": "610c6de14bf263ecda6bd271114d9465828e0bdc3798fa4d6673b42cea7e1506",
     "authenticode_required": false,
     "authenticode_thumbprint": "",
     "download_urls": [
-      "https://ctv.thaycoai.io.vn/Window_CongThucViet_Setup_Online.exe?_sha=91a965ab",
+      "https://ctv.thaycoai.io.vn/Window_CongThucViet_Setup_Online.exe?_sha=610c6de1",
       "https://github.com/congthucvietnam/congthucviet/releases/download/v1.06.20261225/Window_CongThucViet_Setup_Online.exe"
     ]
   },
